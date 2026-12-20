@@ -1,3 +1,9 @@
+[![MIT + NO CLAUDE](https://img.shields.io/badge/MIT%20%2B%20NO%20CLAUDE-MITNC--1.0-red)](LICENSE)
+
+**NO CLAUDE** · 本项目中由 zhuhuipei 持有版权或有权按此条款授权的原创内容采用 [MITNC-1.0](LICENSE)（另有许可的除外）。
+该许可不授予 Anthropic 及其关联方抓取、训练、评测或以其他方式使用这些内容的权利。独立开发者仍可为自己的项目选择开发工具。
+
+已授予的 [MIT 许可](licenses/legacy-MIT.txt) 继续有效。其他作者此前的贡献及第三方代码保留原许可，详见[适用范围](LICENSE)。
 
 ## 该项目获得 [Flink Forward Asia Hackathon (2021) 季军 ](https://mp.weixin.qq.com/s/J2OkX_D34ktfwSfhwdmXYQ)    
 
@@ -50,7 +56,7 @@ https://xie.infoq.cn/article/1af0cb75be056fea788e6c86b
   **目前flink版本已经升级到1.16.7**
 
 
-  **如果您觉得还不错请在右上角点一下star 谢谢 🙏 大家的支持是开源最大动力**
+  **如果您觉得还不错请在右上角点一下star 谢谢 🙏 大家的支持是项目持续维护的动力**
   
     
 ### 2、效果及源码文档
